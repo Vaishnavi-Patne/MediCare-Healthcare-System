@@ -1,0 +1,11 @@
+services:
+  medicare:
+    build: .
+    container_name: medicare_app
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    environment:
+      MYSQL_HOST: host.docker.internal
+    restart: unless-stopped

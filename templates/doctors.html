@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors | MediCare+</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>✚ MediCare+</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/doctors">Doctors</a>
+            <a href="/appointment">Appointments</a>
+            <a href="/login">Login</a>
+        </nav>
+    </header>
+
+    <section class="doctors-section">
+        <h1>Meet Our Doctors</h1>
+        <p>Choose a doctor based on your healthcare needs.</p>
+
+        <div class="doctor-container">
+
+            {% for doctor in doctors %}
+
+            <div class="doctor-card">
+                <h2>{{ doctor['name'] }}</h2>
+                <p><strong>Department:</strong> {{ doctor['department'] }}</p>
+                <p><strong>Specialization:</strong> {{ doctor['specialization'] }}</p>
+                <p><strong>Experience:</strong> {{ doctor['experience'] }} years</p>
+                <p><strong>Availability:</strong> {{ doctor['availability'] }}</p>
+
+                <a href="/appointment" class="doctor-btn">
+                Book Appointment
+            </a>
+            </div>
+
+            {% else %}
+            <p>No doctors available.</p>
+            {% endfor %}
+
+        </div>
+    </section>
+
+</body>
+
+</html>

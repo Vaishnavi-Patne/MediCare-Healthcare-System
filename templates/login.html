@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Login | MediCare+</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>✚ MediCare+</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/doctors">Doctors</a>
+            <a href="/register">Register</a>
+        </nav>
+    </header>
+
+    <section class="doctors-section">
+        <h1>Patient Login</h1>
+        <p>Login to manage your healthcare appointments.</p>
+
+        {% with messages = get_flashed_messages() %} {% for message in messages %}
+        <p>{{ message }}</p>
+        {% endfor %} {% endwith %}
+
+        <form method="POST" class="appointment-form">
+            <label>Email Address</label>
+            <input type="email" name="email" required>
+
+            <label>Password</label>
+            <input type="password" name="password" required>
+
+            <button type="submit">Login</button>
+
+            <p>Don't have an account? <a href="/register">Register here</a></p>
+        </form>
+    </section>
+
+</body>
+
+</html>

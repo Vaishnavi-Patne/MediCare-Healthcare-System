@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediCare+ | Healthcare Management</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="/" class="logo">
+            <span class="logo-icon">✚</span> MediCare
+            <span class="logo-plus">+</span>
+        </a>
+
+        <nav class="nav-links">
+            <a class="active" href="/">Home</a>
+            <a href="/doctors">Find Doctors</a>
+            <a href="/appointment">Appointments</a>
+            <a href="/login">Login</a>
+            <a href="/register" class="nav-btn">Get Started →</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                <span>✦</span> YOUR HEALTH, OUR PRIORITY
+            </div>
+
+            <h1>
+                Healthcare made
+                <span>Simple & Accessible.</span>
+            </h1>
+
+            <p>
+                Connect with trusted doctors, manage appointments and take control of your healthcare journey with MediCare+.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/appointment" class="primary-btn">
+                Book Appointment →
+            </a>
+
+                <a href="/doctors" class="secondary-btn">
+                Explore Doctors
+            </a>
+            </div>
+
+            <div class="trust">
+                <span>✓ Easy Appointment Booking</span>
+                <span>✓ Patient-Friendly Platform</span>
+            </div>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <div class="image-overlay"></div>
+
+            <div class="medical-card">
+                <div class="medical-icon">✚</div>
+
+                <h3>Care that comes first.</h3>
+
+                <p>Your healthcare journey starts here.</p>
+
+                <div class="medical-bottom">
+                    <span>MEDICARE+</span>
+                    <span>♥</span>
+                </div>
+            </div>
+
+            <div class="floating-card">
+                <span class="floating-icon">✓</span>
+                <div>
+                    <strong>Your Health Matters</strong>
+                    <small>We're here to help</small>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="features">
+
+        <div class="section-heading">
+            <span class="section-label">OUR SERVICES</span>
+
+            <h2>
+                Everything You Need,
+                <span>In One Place.</span>
+            </h2>
+
+            <p>
+                Simple digital healthcare management for everyone.
+            </p>
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon blue">👨‍⚕️</div>
+
+                <h3>Find Doctors</h3>
+
+                <p>
+                    Discover doctors and explore available healthcare departments.
+                </p>
+
+                <a href="/doctors">Explore Doctors →</a>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon green">📅</div>
+
+                <h3>Book Appointments</h3>
+
+                <p>
+                    Schedule your medical appointments conveniently online.
+                </p>
+
+                <a href="/appointment">Book Now →</a>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon purple">🏥</div>
+
+                <h3>Patient Dashboard</h3>
+
+                <p>
+                    Access your patient account and manage your healthcare appointments.
+                </p>
+
+                <a href="/dashboard">View Dashboard →</a>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon orange">💙</div>
+
+                <h3>Health Guidance</h3>
+
+                <p>
+                    Get basic department suggestions based on reported symptoms.
+                </p>
+
+                <a href="/register">Get Started →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA SECTION -->
+    <section class="cta">
+
+        <div class="cta-content">
+            <span>YOUR HEALTH JOURNEY STARTS HERE</span>
+
+            <h2>Better Healthcare Begins With You.</h2>
+
+            <p>
+                Create your patient account and experience simpler healthcare management.
+            </p>
+
+            <a href="/register" class="cta-btn">
+            Join MediCare+ →
+        </a>
+        </div>
+
+        <div class="cta-decoration">✚</div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="/" class="logo footer-logo">
+                ✚ MediCare+
+            </a>
+
+                <p>
+                    Making healthcare simpler, smarter and accessible.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="/">Home</a>
+                <a href="/doctors">Doctors</a>
+                <a href="/appointment">Appointments</a>
+                <a href="/login">Login</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Patient</h4>
+                <a href="/register">Create Account</a>
+                <a href="/dashboard">Dashboard</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 MediCare+ | Healthcare Management System
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

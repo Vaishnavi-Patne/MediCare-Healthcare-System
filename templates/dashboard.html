@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Dashboard | MediCare+</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="dashboard-navbar">
+        <a href="/" class="logo">✚ MediCare+</a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/doctors">Doctors</a>
+            <a href="/appointment">Appointments</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </header>
+
+    <main class="patient-dashboard">
+
+        <!-- WELCOME BANNER -->
+        <section class="dashboard-welcome">
+            <div>
+                <span class="dashboard-label">PATIENT DASHBOARD</span>
+
+                <h1>Welcome back, {{ session['patient_name'] }}!</h1>
+
+                <p>
+                    Your healthcare journey matters to us. Manage your appointments and connect with doctors.
+                </p>
+
+                <a href="/appointment" class="dashboard-primary">
+                + Book an Appointment
+            </a>
+            </div>
+
+            <div class="welcome-symbol">✚</div>
+        </section>
+
+
+        <!-- QUICK ACTIONS -->
+        <section class="dashboard-main">
+
+            <div class="dashboard-heading">
+                <div>
+                    <h2>Your Healthcare</h2>
+                    <p>Everything you need in one place.</p>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+
+                <article class="dashboard-card">
+                    <div class="dash-icon blue-icon">👨‍⚕️</div>
+                    <h3>Find Doctors</h3>
+                    <p>
+                        Explore our available doctors and their medical specializations.
+                    </p>
+                    <a href="/doctors">Explore Doctors →</a>
+                </article>
+
+                <article class="dashboard-card">
+                    <div class="dash-icon green-icon">📅</div>
+                    <h3>Book Appointment</h3>
+                    <p>
+                        Choose a doctor and schedule your preferred appointment.
+                    </p>
+                    <a href="/appointment">Book Now →</a>
+                </article>
+
+                <article class="dashboard-card">
+                    <div class="dash-icon purple-icon">🏥</div>
+                    <h3>My Account</h3>
+                    <p>
+                        You are logged in to your personal patient account.
+                    </p>
+                    <a href="/logout">Logout →</a>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- INFORMATION SECTION -->
+        <section class="dashboard-info">
+            <div class="info-icon">💙</div>
+
+            <div>
+                <h3>Your Health, Our Priority</h3>
+                <p>
+                    MediCare+ makes it easier to find doctors and manage your healthcare appointments.
+                </p>
+            </div>
+
+            <a href="/doctors">Meet Our Doctors →</a>
+        </section>
+
+    </main>
+
+    <footer class="dashboard-footer">
+        © 2026 MediCare+ | Healthcare Management System
+    </footer>
+
+</body>
+
+</html>

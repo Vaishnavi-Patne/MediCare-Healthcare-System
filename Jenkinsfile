@@ -6,7 +6,6 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
-                echo 'GitHub source code checked out successfully'
             }
         }
 
@@ -22,15 +21,21 @@ pipeline {
             }
         }
 
+        stage('Deploy to Kubernetes') {
+            steps {
+                bat 'kubectl set image deployment/medicare-deployment medicare=medicare-healthcare-system-medicare:latest'
+                bat 'kubectl rollout status deployment/medicare-deployment'
+            }
+        }
     }
 
     post {
         success {
-            echo 'MediCare CI Pipeline completed successfully!'
+            echo 'MediCare CI/CD Pipeline completed successfully!'
         }
 
         failure {
-            echo 'MediCare CI Pipeline failed!'
+            echo 'MediCare CI/CD Pipeline failed!'
         }
     }
 }

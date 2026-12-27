@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: medicare-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: medicare
+  template:
+    metadata:
+      labels:
+        app: medicare
+    spec:
+      containers:
+        - name: medicare
+          image: medicare-healthcare-system-medicare:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000
+          envFrom:
+            - secretRef:
+                name: medicare-secrets
+          env:
+            - name: MYSQL_HOST
+              value: host.docker.internal
